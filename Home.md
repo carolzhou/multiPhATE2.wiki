@@ -1,6 +1,6 @@
-Welcome to the multiPhATE2 wiki!
+# Welcome to the multiPhATE2 wiki!
 
-In this document you will find several use cases to assist you in running multiPhATE2 and interpreting the outputs. Here you will learn:
+## In this document you will find several use cases to assist you in running multiPhATE2 and interpreting the outputs. Here you will learn:
 
 1) How to create and configure a multiPhATE2 configuration file.
 2) How to check your database configurations.
@@ -11,4 +11,4 @@ In this document you will find several use cases to assist you in running multiP
 7) How to speed computation using parallel processing.
 8) How to control verbosity.
 
-Thank you for using multiPhATE2!
+<b>Thank you for using multiPhATE2!
