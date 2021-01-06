@@ -40,27 +40,27 @@ phate_runPipeline.out
 
 In each genome’s PipelineOutput/ subdirectory, you should find many intermediate and final results files. The following results files are of particular interest:
 
-# Final gene-caller outputs converted to multiPhATE2’s cgc format:
+Final gene-caller outputs converted to multiPhATE2’s cgc format:
 glimmer.cgc
 phanotate.cgc
 Prodigal.cgc
 
-# Computed gene-call sets
+Computed gene-call sets
 commoncore.cgc
 consensus.cgc
 superset.cgc
 
-# Results from compare across the three gene callers
+Results from compare across the three gene callers
 CGC_results.txt
 
-# Predicted gene and protein fasta files, based on primary_calls parameter
+Predicted gene and protein fasta files, based on primary_calls parameter
 genes.fnt
 proteins.faa
 
 
 Let’s examine some of these files in detail.  Here is a segment of the commoncore.cgc file:
 
-# Common-core gene calls, identical among gene callers
+\# Common-core gene calls, identical among gene callers
 Gene No.        Strand  LeftEnd RightEnd        Length  Contig  Callers
 1       -       187     1221    1035    Eb_P2_NC_001895_1_Enterobacteria_phage_P2__complete_genome      All_callers
 2       +       4080    5153    1074    Eb_P2_NC_001895_1_Enterobacteria_phage_P2__complete_genome      All_callers
@@ -70,8 +70,8 @@ The commoncore.cgc file lists gene calls that are equivalent among all gene call
 
 Now let’s examine the consensus file, consensus.cgc:
 
-# Consensus gene calls, stop codon in agreement among all gene callers
-# Start codons are reported as that which yield the longest gene
+\# Consensus gene calls, stop codon in agreement among all gene callers
+\# Start codons are reported as that which yield the longest gene
 Gene No.        Strand  LeftEnd RightEnd        Length  Contig  Callers
 1       +       1       141     141     Eb_P2_NC_001895_1_Enterobacteria_phage_P2__complete_genome      prodigal
 2       -       187     1221    1035    Eb_P2_NC_001895_1_Enterobacteria_phage_P2__complete_genome      glimmer_phanotate_prodigal
@@ -88,7 +88,7 @@ The consensus.cgc file comprises a non-redundant list of gene calls from all cal
 
 The superset.cgc file comprises a non-redundant list of all non-identical gene calls predicted by all gene callers. Both start and stop codons must be identical among gene calls:
 
-# Superset gene calls, corresponding to cgc.gff
+\# Superset gene calls, corresponding to cgc.gff
 Gene No.        Strand  LeftEnd RightEnd        Length  Contig  Callers
 1       +       1       141     141     Eb_P2_NC_001895_1_Enterobacteria_phage_P2__complete_genome      prodigal
 2       -       187     1221    1035    Eb_P2_NC_001895_1_Enterobacteria_phage_P2__complete_genome      all callers
