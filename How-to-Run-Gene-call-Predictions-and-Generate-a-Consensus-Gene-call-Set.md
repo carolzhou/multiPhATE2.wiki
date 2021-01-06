@@ -99,21 +99,21 @@ Gene No.        Strand  LeftEnd RightEnd        Length  Contig  Calle
  
 Finally, the CGC_results.txt file is a tab-delimited comparison among all gene calls. This file can be imported into a spreadsheet program for easy viewing of the similarities and differences among the results of the gene callers. In addition, statistics are provided regarding the gene-call comparisons. 
 
-<insert figure>
+INSERT FIGURE
 
 The Gene-Call Table comprises a side-by-side listing of the gene calls from each of the gene callers. The above table lists for genome Eb_P2 a portion of the glimmer, phanotate, and prodigal (in alphabetical order) gene calls. 
 
 Scrolling down in the CGC_results.txt file, we find a summary of the numbers of gene calls and average lengths of gene calls per gene caller. 
 
-<insert figure>
+INSERT FIGURE
 
 The Gene-Call Scores table provides crude scores that indicate how well a given gene-call agreed with that of the other gene callers.
 
-<insert figure>
+INSERT FIGURE
 
 And finally, gene-call consensus scores provide an indication regarding how well each gene caller’s results were in agreement with the other gene callers. It is typical that phanotate’s consensus score is lower than those of other gene callers, since phanotate tends to make more gene calls for shorter genes not predicted by other callers.
 
-<insert figure>
+INSERT FIGURE
 
 The gene.fnt and protein.faa files contain the gene and protein fasta sequences for the gene call set that was specified in the user’s configuration file by the primary_calls parameter. In our current example, the fasta headers look like this:
 
