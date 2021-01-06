@@ -1,4 +1,4 @@
-How to check your database configurations.
+2. How to check your database configurations.
 
 Start your multiphate Conda environment:  $ conda activate multiphate
 Enter your database location(s) in the PhATE Annotation section of your configuration file.
