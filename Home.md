@@ -1,6 +1,6 @@
 # Welcome to the multiPhATE2 wiki!
 
-## In this document you will find several use cases to assist you in running multiPhATE2 and interpreting the outputs. Here you will learn:
+## In this wiki you will find sample use cases to assist you in running multiPhATE2 and interpreting the outputs. Here you will learn:
 
 1) How to create and configure a multiPhATE2 configuration file.
 2) How to check your database configurations.
