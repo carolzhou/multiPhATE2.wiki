@@ -11,4 +11,6 @@
 7) How to speed computation using parallel processing.
 8) How to control verbosity.
 
+## And, included in the last wiki page is a chart comparing multiPhATE2 to the original multiPhATE code.
+
 <b>Thank you for using multiPhATE2!
